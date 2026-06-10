@@ -42,7 +42,7 @@ AgeRating: g (0+), pg13 (13+), pg16 (16+), pg18 (18+)
 
 Структура проекта
 
-employee_manager/
+lastdartproject/
   bin/
     main.dart
   lib/
@@ -71,7 +71,7 @@ employee_manager/
 Требования: Dart SDK 3.0.0+
 
 Запуск:
-cd employee_manager
+cd lastdartproject
 dart run bin/main.dart
 
 Компиляция:

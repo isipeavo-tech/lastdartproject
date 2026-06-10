@@ -1,9 +1,9 @@
-import 'package:employee_manager/services/movie_service.dart';
-import 'package:employee_manager/services/logger_service.dart';
-import 'package:employee_manager/storage/binary_storage.dart';
-import 'package:employee_manager/storage/repository.dart';
-import 'package:employee_manager/models/movie.dart';
-import 'package:employee_manager/menu/menu.dart';
+import 'package:lastdartproject/services/movie_service.dart';
+import 'package:lastdartproject/services/logger_service.dart';
+import 'package:lastdartproject/storage/binary_storage.dart';
+import 'package:lastdartproject/storage/repository.dart';
+import 'package:lastdartproject/models/movie.dart';
+import 'package:lastdartproject/menu/menu.dart';
 
 Future<void> main() async {
   final logger = LoggerService(logFilePath: 'logs.txt');
